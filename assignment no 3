@@ -1,0 +1,13 @@
+# Area of Circle
+pi = 3.1416
+r = float(input("Enter radius: "))
+print("Area of Circle =", pi * r * r)
+
+# Area of Square
+side = float(input("Enter side: "))
+print("Area of Square =", side * side)
+
+# Area of Triangle
+base = float(input("Enter base: "))
+height = float(input("Enter height: "))
+print("Area of Triangle =", 0.5 * base * height)
